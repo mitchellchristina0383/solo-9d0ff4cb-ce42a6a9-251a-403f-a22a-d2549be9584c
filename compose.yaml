@@ -1,10 +1,10 @@
 services:
-  power-drill:
+  replication-drill:
     build:
       context: .
       dockerfile: Dockerfile
-    image: gsb-power-drill:latest
-    container_name: gsb-power-drill
+    image: replication-drill:latest
+    container_name: replication-drill
     ports:
       - "8000:8000"
     environment:
